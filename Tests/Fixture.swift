@@ -1,0 +1,17 @@
+import Foundation
+
+// GERADO por scripts/make-test-fixture.sh — não edite.
+// Pacote Ventoy sintético (9.9.9): boot.img de 512 B, core.img de 5000 B, EFI de 32 MiB com rótulo VTOYEFI.
+enum Fixture {
+    static let version = "9.9.9"
+    static let tarballName = "ventoy-9.9.9-linux.tar.gz"
+    static let sha256 = "2fb4e5d6dbf77b9cfc9d58db54804294b83016263f74360ebd76fb2e98409b7b"
+    static let tarballBase64 =
+        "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"
+
+    static func writeTarball(into dir: URL) throws -> URL {
+        let url = dir.appendingPathComponent(tarballName)
+        try Data(base64Encoded: tarballBase64)!.write(to: url)
+        return url
+    }
+}

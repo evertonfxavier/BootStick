@@ -1,0 +1,14 @@
+# macOS
+.DS_Store
+
+# what the build makes (the app, the disk image, the CLI)
+/build/
+
+# scratch of the swiftc-only workflow (see README, "Why swiftc")
+/.build/
+/.swiftpm/
+
+# editors
+.idea/
+.vscode/
+*.xcodeproj/xcuserdata/

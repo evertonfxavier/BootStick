@@ -1,0 +1,67 @@
+name: Bug report
+description: Something does not work as it should
+labels: [bug]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Security problem? **Do not report it here.** Use *Security > Report a vulnerability* (see SECURITY.md).
+
+        **Never paste the output of a command you are unsure about on a disk you care about.** BootStick erases the disk you pick.
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened
+      description: And what you expected instead.
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to reproduce
+      placeholder: |
+        1. Plug a 32 GB USB stick
+        2. Install, with the volume name "MyBoot"
+        3. ...
+    validations:
+      required: true
+  - type: dropdown
+    id: where
+    attributes:
+      label: Where does it happen
+      multiple: true
+      options:
+        - Install (erase and write)
+        - Update (keep the ISOs)
+        - Verify
+        - Downloading Ventoy
+        - The window (interface)
+        - The command line
+        - The stick does not boot on a PC
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: BootStick version
+      description: From the release you installed, e.g. v0.1.3.
+    validations:
+      required: true
+  - type: input
+    id: macos
+    attributes:
+      label: macOS version and chip
+      placeholder: macOS 15.2, Apple silicon
+    validations:
+      required: true
+  - type: input
+    id: stick
+    attributes:
+      label: The USB stick, and the PC that did not boot it
+      description: Only if the stick does not boot. Brand, size, and the PC's model and firmware (UEFI or legacy, Secure Boot on or off).
+  - type: textarea
+    id: logs
+    attributes:
+      label: Output
+      description: |
+        The output of `bootstick verify diskN` (read only) and of `bootstick list` helps. Remove anything private.

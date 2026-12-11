@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+    <!--
+      The app is signed with the hardened runtime (required to be notarized) and asks for nothing more. Not sandboxed:
+      it runs its own binary as administrator (osascript) to write raw disks and runs diskutil and hdiutil, none of
+      which the sandbox allows. It needs no entitlement for that: the administrator prompt is the user's consent.
+    -->
+</dict>
+</plist>

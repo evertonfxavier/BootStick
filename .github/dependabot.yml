@@ -1,0 +1,11 @@
+version: 2
+
+updates:
+  # the versions of the actions in .github/workflows (the project has no other dependencies: see the README)
+  - package-ecosystem: github-actions
+    directory: /
+    schedule:
+      interval: weekly
+    groups:
+      actions:
+        patterns: ['*']
